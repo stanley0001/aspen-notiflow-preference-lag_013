@@ -1,0 +1,15 @@
+# keep only code artifacts in the task repo
+*
+!.gitignore
+!Dockerfile
+!substrate/
+!substrate/**
+
+# local caches
+substrate/.venv/
+substrate/**/.venv/
+substrate/**/__pycache__/
+substrate/**/.pytest_cache/
+substrate/**/*.pyc
+substrate/**/*.pyo
+substrate/.coverage
